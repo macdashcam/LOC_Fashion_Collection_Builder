@@ -10,7 +10,7 @@
 # site domain, full URL to the production location of your collection
 url: https://macdashcam.github.io
 # path to location on the domain if necessary e.g. /digital/hjccc
-baseurl: /collectionbuilder01
+baseurl: /LOC_Fashion_Collection_Builder
 # location of code, the full url to your github repository
 source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 
@@ -18,14 +18,14 @@ source-code: https://github.com/CollectionBuilder/collectionbuilder-csv
 # SITE SETTINGS
 #
 # title of site appears in banner
-title: African American LGBT Artists CollectionBuilder
+title: Fashion and Hats CollectionBuilder
 # tagline, a short phrase that will appear throughout the site in the top banner
-tagline: Featuring 20th Century African American Artists
+tagline: Fashion From the Past
 # description appears in meta tags and other locations
 # this description might appear in search result lists, keep around 160 characters max
-description: "This site features objects from African American Artists hosted by the Library of Congress. This was created for SI 676 at the University of Michigan."
+description: "This site features objects from historical fashion hosted by the Library of Congress. This was created for SI 676 at the University of Michigan."
 # keywords, a short list of subjects describing the collection, separated by semicolon, to appear in rich markup
-keywords: arts; history; african-american; lgbt
+keywords: arts; history; fashion; hats
 # creator of the digital collection, to appear in meta tags; we typically use our GitHub usernames but feel free to just use your name
 author: Mac Jackson (macdashcam)
 
@@ -34,7 +34,7 @@ author: Mac Jackson (macdashcam)
 #
 # Set the metadata for your collection (the name of the CSV file in your _data directory that describes the objects in your collection) 
 # Use the filename of your CSV **without** the ".csv" extension! E.g. _data/demo-metadata.csv --> "demo-metadata"
-metadata: cb_metadata01
+metadata: cb_metadata_fh
 # page generation settings [optional!]
 # [optional: only used if you need to tweak CB defaults or generate from more than one data file]
 # page_gen:
